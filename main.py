@@ -6,7 +6,7 @@ TEXT = "I jammed because Tray 2 is full of warm air and one curled page; this is
 
 
 def output_dir():
-    return os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    return os.environ.get("MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output"))
 
 
 def main():
